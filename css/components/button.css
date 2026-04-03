@@ -1,0 +1,16 @@
+.btn-red {
+  background-color: #6b0f1a;
+  padding: 15px 30px;
+  border-radius: 30px;
+  color: white;
+  font-weight: 600;
+  font-family: "Raleway", sans-serif;
+  box-shadow: 3px 3px 10px rgba(0,0,0,0.3);
+  display: inline-block;
+  letter-spacing: 1px;
+}
+
+.btn-red:hover {
+  background-color: white;
+  color: #6b0f1a;
+}
